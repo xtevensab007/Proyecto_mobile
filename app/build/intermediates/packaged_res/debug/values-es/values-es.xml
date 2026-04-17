@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_note">Agregar Nota</string>
+    <string name="add_task">Agregar Tarea</string>
+    <string name="app_name">Mis Notas</string>
+    <string name="cancel">Cancelar</string>
+    <string name="confirm_delete">¿Eliminar este elemento?</string>
+    <string name="delete">Eliminar</string>
+    <string name="due_date">Fecha límite</string>
+    <string name="edit_note">Editar Nota</string>
+    <string name="edit_task">Editar Tarea</string>
+    <string name="field_required">Este campo es obligatorio</string>
+    <string name="no_notes">Sin notas aún.\nToca + para agregar una.</string>
+    <string name="no_tasks">Sin tareas para este día.</string>
+    <string name="note_content">Contenido</string>
+    <string name="note_content_hint">Escribe algo…</string>
+    <string name="note_title">Título</string>
+    <string name="note_title_hint">Título de la nota…</string>
+    <string name="priority">Prioridad</string>
+    <string name="priority_high">Alta</string>
+    <string name="priority_low">Baja</string>
+    <string name="priority_medium">Media</string>
+    <string name="save">Guardar</string>
+    <string name="save_task">Guardar Tarea</string>
+    <string name="set_time">Establecer hora</string>
+    <string name="tab_calendar">Calendario</string>
+    <string name="tab_notes">Notas</string>
+    <string name="task_description">Descripción</string>
+    <string name="task_description_hint">Descripción de la tarea…</string>
+    <string name="task_title">Título</string>
+    <string name="task_title_hint">Título de la tarea…</string>
+    <string name="today">Hoy</string>
+    <string name="upcoming">Próximos</string>
+</resources>
